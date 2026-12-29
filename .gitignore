@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+override.cfg
+
+# Signing / secrets / local env
+*.keystore
+*.jks
+.env
+.env.*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

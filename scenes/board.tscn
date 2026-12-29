@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bschi7fpafigp"]
+
+[ext_resource type="Texture2D" uid="uid://bskx0hx2cd4y" path="res://assets/png/Brown and white chess board sprite.png" id="1_tx6nw"]
+[ext_resource type="Texture2D" uid="uid://w4rfiexc5b3t" path="res://assets/png/black_pawn.png" id="2_nglv8"]
+
+[node name="board" type="Sprite2D" unique_id=1871142762]
+position = Vector2(5, 3)
+texture = ExtResource("1_tx6nw")
+
+[node name="pieces" type="Node2D" parent="." unique_id=827879629]
+
+[node name="bpw" type="Sprite2D" parent="pieces" unique_id=2053647498]
+position = Vector2(50, 25)
+texture = ExtResource("2_nglv8")
+
+[node name="bkn" type="Sprite2D" parent="pieces" unique_id=557073963]
+
+[node name="bbs" type="Sprite2D" parent="pieces" unique_id=1195266198]
+
+[node name="brk" type="Sprite2D" parent="pieces" unique_id=1161332390]
+
+[node name="bqu" type="Sprite2D" parent="pieces" unique_id=860057481]
+
+[node name="bkg" type="Sprite2D" parent="pieces" unique_id=1746904880]
+
+[node name="wpw" type="Sprite2D" parent="pieces" unique_id=756544013]
+
+[node name="wkn" type="Sprite2D" parent="pieces" unique_id=1298386017]
+
+[node name="wbs" type="Sprite2D" parent="pieces" unique_id=568672593]
+
+[node name="wrk" type="Sprite2D" parent="pieces" unique_id=2069269018]
+
+[node name="wqu" type="Sprite2D" parent="pieces" unique_id=1149703737]
+
+[node name="wkg" type="Sprite2D" parent="pieces" unique_id=681949293]
+position = Vector2(32.999985, 234.99997)
+scale = Vector2(0.14648438, 0.15039063)
+
+[node name="dots" type="Node2D" parent="." unique_id=967502888]
+
+[node name="turn" type="Sprite2D" parent="." unique_id=502631287]

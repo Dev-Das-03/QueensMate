@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bf2ellv6lgof8"]
+
+[node name="main" type="Node2D" unique_id=2095397610]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1863161155]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1007455497]
